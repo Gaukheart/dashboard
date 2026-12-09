@@ -1,30 +1,59 @@
-# Satellite monitoring dashboard
+# AIsight — Satellite Health Monitoring and Decision Support Dashboard
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+## Project Overview
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/musabekovagulsimhan-6947s-projects/v0-satellite-monitoring-dashboard)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/i6hRWLZid0c)
+AIsight is an interactive satellite health monitoring and decision-support prototype developed during the 24-hour ActInSpace 2026 international hackathon.
 
-## Overview
+The platform demonstrates how satellite health indicators, machine learning metrics, and projected operational outcomes can be integrated into a unified decision-support interface.
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+## Achievement
 
-## Deployment
+**1st Place — ActInSpace 2026, Kazakhstan National Stage**
 
-Your project is live at:
+Team: SUniverse
 
-**[https://vercel.com/musabekovagulsimhan-6947s-projects/v0-satellite-monitoring-dashboard](https://vercel.com/musabekovagulsimhan-6947s-projects/v0-satellite-monitoring-dashboard)**
+## Key Features
 
-## Build your app
+- Satellite health monitoring
+- Anomaly and risk visualization
+- Machine learning performance metrics
+- Interactive decision-support workflow
+- Projected impact analysis
+- Before-and-after performance comparison
 
-Continue building your app on:
+## Technology Stack
 
-**[https://v0.app/chat/i6hRWLZid0c](https://v0.app/chat/i6hRWLZid0c)**
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Vercel
 
-## How It Works
+## Individual Contribution
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+**Gaukhar Talaibekkyzy — Dashboard Developer**
+
+Responsible for the dashboard design, frontend implementation, interactive workflow, state management, and data visualization.
+
+AI-assisted development tools were used during rapid prototyping. Machine learning models were developed separately by other team members.
+
+## Prototype Scope
+
+The dashboard uses illustrative data to demonstrate the proposed monitoring and decision-support workflow. It is not connected to operational satellite systems.
+
+## Research Relevance
+
+- Human-centered decision-support systems
+- Critical infrastructure resilience
+- Risk visualization and assessment
+- AI transparency and accountability
+- Digital governance
+
+## Live Demonstration
+
+[Explore AIsight Dashboard](https://dashboard-sepia-three-79.vercel.app/dashboard)
+
+## Official Recognition
+
+[ActInSpace 2026 — Satbayev University](https://satbayev.university/en/news/the-first-step-into-space-satbayev-university-hosted-the-first-stage-of-actinspace-2026-international-hackathon)
